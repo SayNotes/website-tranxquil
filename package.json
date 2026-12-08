@@ -1,0 +1,14 @@
+{
+  "name": "website-tranxquil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page catering Tranxquill (HTML + Tailwind CSS)",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
