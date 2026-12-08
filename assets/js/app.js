@@ -8,11 +8,11 @@
   var save = function () { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} };
 
   var menu = [];
-  document.querySelectorAll('#menu .menu-card').forEach(function (card) {
-    var name = card.querySelector('.mc-name').textContent.trim();
-    var digits = (card.querySelector('.price').textContent.match(/\d/g) || []).join('');
+  document.querySelectorAll('[data-menu-card]').forEach(function (card) {
+    var name = card.querySelector('[data-name]').textContent.trim();
+    var digits = (card.querySelector('[data-price]').textContent.match(/\d/g) || []).join('');
     var item = { id: name, name: name, price: digits ? parseInt(digits, 10) : null, card: card };
-    var link = card.querySelector('a.btn');
+    var link = card.querySelector('[data-wa]');
     var box = document.createElement('div');
     box.className = 'qty-box';
     link.replaceWith(box);
