@@ -72,9 +72,10 @@
       var cc = document.querySelector('.cb-count'); cc.classList.remove('bump'); void cc.offsetWidth; cc.classList.add('bump');
     }
     render.last = porsi;
-    $('cbPorsi').textContent = porsi + ' porsi';
-    $('cbSub').textContent = left ? 'Kurang ' + left + ' porsi lagi' : 'Minimal order terpenuhi';
-    $('cbTotal').textContent = total ? '· ' + fmt(total) : '';
+    $('cbPorsi').textContent = porsi;
+    $('cbSub').textContent = 'Kurang ' + left + ' porsi lagi';
+    $('cbSub').hidden = !left;
+    $('cbTotal').textContent = total ? fmt(total) : (pending ? 'Harga menyusul' : fmt(0));
     $('cpText').textContent = porsi + ' dari minimal ' + MIN + ' porsi';
     $('cpFill').style.width = Math.min(100, porsi / MIN * 100) + '%';
     $('cfPorsi').textContent = porsi;
