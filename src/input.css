@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Token warna dan font Tranxquill */
+/* Token warna, font, dan animasi Tranxquill */
 @theme {
   --color-txq-red: #D7261E;
   --color-txq-red-dark: #B01C16;
@@ -8,18 +8,96 @@
   --color-txq-ink: #1F1410;
   --color-txq-cream: #FFF8EC;
   --color-txq-sand: #FFF1D0;
+  --color-txq-honey: #FFE9A8;
   --color-txq-line: #F1E3C8;
   --color-txq-border: #E6D3B0;
   --color-txq-muted: #4A3B31;
   --color-txq-soft: #5C4B40;
+  --color-txq-faint: #6B5A4E;
   --color-txq-leaf: #2F9E44;
   --color-txq-leaf-dark: #1E7A34;
+  --color-txq-leaf-light: #3DB656;
 
   --font-display: "Anton", sans-serif;
   --font-sans: "Figtree", system-ui, sans-serif;
+
+  --animate-marquee: marquee 32s linear infinite;
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
 }
 
 @layer base {
   html { scroll-behavior: smooth; }
-  body { @apply bg-txq-cream font-sans text-txq-ink; }
+  body { @apply bg-txq-cream font-sans text-txq-ink; line-height: normal; }
+  #menu, #cara-pesan, #faq, #lokasi { scroll-margin-top: 68px; }
 }
+
+@layer components {
+  /* Latar titik-titik di hero */
+  .bg-dots {
+    background-image: radial-gradient(rgb(255 255 255 / .10) 1.5px, transparent 1.6px);
+    background-size: 22px 22px;
+  }
+
+  /* Tombol tambah & pengatur jumlah (dibuat oleh assets/js/app.js) */
+  .qty-box { @apply ml-auto flex justify-end; }
+  .add-btn {
+    @apply min-h-11 cursor-pointer rounded-full border-0 bg-txq-leaf px-4 py-2.5 text-[13px] font-bold text-white transition hover:-translate-y-0.5;
+  }
+  .stepper { @apply flex items-center rounded-full bg-txq-sand p-[3px]; }
+  .stepper button {
+    @apply size-[38px] cursor-pointer rounded-full border-0 bg-white text-xl leading-none font-bold text-txq-ink shadow-sm hover:bg-txq-yellow;
+  }
+  .stepper input {
+    @apply w-[38px] appearance-none border-0 bg-transparent text-center text-[15px] font-extrabold text-txq-ink;
+    -moz-appearance: textfield;
+  }
+  .stepper input::-webkit-outer-spin-button,
+  .stepper input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .stepper.small button { @apply size-[34px] text-lg; }
+  .stepper.small input { @apply w-[38px]; }
+
+  /* Daftar item di keranjang */
+  .cart-list li { @apply flex items-center justify-between gap-3 rounded-[14px] bg-white py-2.5 pr-2.5 pl-3.5; }
+  .ci-info { @apply flex min-w-0 flex-col gap-0.5; }
+  .ci-info strong { @apply text-[15px]; }
+  .ci-info span { @apply text-[13px] text-txq-soft; }
+
+  /* Isian form checkout */
+  .field-input {
+    @apply min-h-[46px] w-full rounded-xl border-[1.5px] border-txq-border bg-[#FFFBF3] px-3 py-[11px] text-base text-txq-ink outline-none;
+    @apply focus:border-txq-leaf focus:ring-3 focus:ring-txq-leaf/20 aria-invalid:border-txq-red-dark;
+  }
+
+  /* Animasi bar & panel keranjang */
+  .cart-bar { animation: bar-in .32s cubic-bezier(.2,.85,.25,1); }
+  .cb-count.bump { animation: bump .35s ease; }
+  dialog.cart[open] { display: flex; flex-direction: column; animation: cart-up .34s cubic-bezier(.2,.85,.25,1); }
+  dialog.cart::backdrop { background: rgb(31 20 16 / .6); }
+  dialog.cart[open]::backdrop { animation: cart-fade .28s ease; }
+  dialog.cart.closing { animation: cart-down .24s ease-in forwards; }
+  dialog.cart.closing::backdrop { animation: cart-fade-out .24s ease-in forwards; }
+  dialog.cart[open] .cart-list li { animation: item-in .3s ease both; }
+  dialog.cart[open] .cart-list li:nth-child(2) { animation-delay: .04s; }
+  dialog.cart[open] .cart-list li:nth-child(3) { animation-delay: .08s; }
+  dialog.cart[open] .cart-list li:nth-child(n+4) { animation-delay: .12s; }
+  @media (min-width: 768px) {
+    dialog.cart[open] { animation-name: cart-pop; animation-duration: .26s; }
+    dialog.cart.closing { animation-name: cart-pop-out; animation-duration: .18s; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    dialog.cart[open], dialog.cart[open]::backdrop, dialog.cart.closing,
+    .cart-bar, .cb-count.bump, dialog.cart[open] .cart-list li { animation: none; }
+  }
+}
+
+@keyframes cart-up { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes cart-down { from { transform: none; } to { transform: translateY(100%); } }
+@keyframes cart-pop { from { opacity: 0; transform: translateY(18px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes cart-pop-out { to { opacity: 0; transform: translateY(12px) scale(.97); } }
+@keyframes cart-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes cart-fade-out { to { opacity: 0; } }
+@keyframes bar-in { from { transform: translateY(140%); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes bump { 40% { transform: scale(1.18); } 100% { transform: none; } }
+@keyframes item-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
