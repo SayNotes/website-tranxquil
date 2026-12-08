@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catering Tranxquill – Viet-Thai Street Food di Tebet</title>
+<meta name="description" content="Catering Viet-Thai untuk kantor dan acara dari Tranxquill, Tebet. Halal, tanpa babi, lard, alkohol, dan angciu. Pesan via WhatsApp 0811-1889-478.">
+<meta name="theme-color" content="#D7261E">
+<link rel="icon" href="logo-txq.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="logo-txq-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Figtree:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFF8EC}
+html{scroll-behavior:smooth}
+a{color:#C81E1E}a:hover{color:#9B1414}
+.nav-links{display:none}
+.wa-float{display:flex}
+.btn{transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px)}
+a:focus-visible,summary:focus-visible{outline:3px solid #1F1410;outline-offset:3px}
+details summary{list-style:none;cursor:pointer}
+details summary::-webkit-details-marker{display:none}
+details[open] .faq-plus{transform:rotate(45deg)}
+.faq-plus{transition:transform .2s ease}
+@media (min-width:860px){.nav-links{display:flex}.wa-float{display:none}}
+.hero{position:relative;background-color:#D7261E;background-image:radial-gradient(rgba(255,255,255,.10) 1.5px,transparent 1.6px);background-size:22px 22px;color:#FFFFFF;overflow:hidden;padding:40px 20px 36px;box-shadow:inset 0 -10px 16px -10px rgba(0,0,0,.25)}
+.hero-inner{max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:36px 48px;padding-bottom:56px}
+.hero-copy{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:20px;position:relative;z-index:2}
+.hero-chip{align-self:flex-start;display:flex;align-items:center;gap:8px;background:#FFFFFF;color:#B01C16;border-radius:999px;padding:6px 14px 6px 6px;font-size:13px;font-weight:700;letter-spacing:.2px}
+.chip-ico{width:24px;height:24px;border-radius:50%;background:#D7261E;color:#FFC72C;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hero-title{margin:0;font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;font-size:clamp(56px,12vw,124px);letter-spacing:.5px;display:flex;flex-direction:column}
+.ht-yellow{color:#FFC72C}
+.ht-small{font-size:.38em;line-height:1.1;margin-top:10px;letter-spacing:1px}
+.hero-sub{margin:0;font-size:clamp(16px,1.6vw,18px);line-height:1.6;max-width:540px;color:#FFFFFF}
+.hero-halal{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.halal-badge{display:flex;align-items:center;gap:8px;background:#FFFFFF;color:#1E7A34;border-radius:999px;padding:6px 6px 6px 14px;font-size:14px;font-weight:800;letter-spacing:.6px}
+.halal-cert{border:1.5px dashed #1E7A34;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;letter-spacing:0}
+.halal-note{margin:-6px 0 0;font-size:14px;font-weight:700;color:#FFC72C;letter-spacing:.3px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.btn-yellow{background:#FFC72C;color:#1F1410;text-decoration:none;font-weight:800;font-size:16px;padding:16px 26px;border-radius:999px;display:flex;align-items:center;gap:10px;box-shadow:0 10px 0 #B01C16}
+.btn-yellow:hover{color:#1F1410}
+.btn-ghost{color:#FFFFFF;text-decoration:none;font-weight:700;font-size:16px;padding:14px 24px;border-radius:999px;border:2px solid #FFFFFF;display:flex;align-items:center;gap:10px}
+.btn-ghost:hover{color:#1F1410;background:#FFFFFF}
+.hero-trust{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px;font-weight:600}
+.hero-trust li{display:flex;align-items:center;gap:6px}
+.hero-art{flex:1 1 340px;min-width:0;position:relative;width:100%;max-width:540px;aspect-ratio:1/0.95;margin:0 auto}
+.art-sun{position:absolute;right:4%;top:6%;width:72%;aspect-ratio:1/1;border-radius:50%;background:#FFC72C}
+.photo{position:absolute;background:#FFF1D0;border:8px solid #FFFFFF;border-radius:22px;box-shadow:0 18px 36px rgba(60,10,5,.35);display:flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box}
+.ph{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:#6B5A4E;padding:10px}
+.ph b{color:#B01C16;font-size:13px;letter-spacing:.5px}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block}
+.photo-a{left:4%;top:12%;width:56%;aspect-ratio:4/5;transform:rotate(-6deg);z-index:2}
+.photo-b{right:2%;top:2%;width:42%;aspect-ratio:1/1;transform:rotate(6deg);z-index:1}
+.photo-c{right:6%;bottom:4%;width:44%;aspect-ratio:5/4;transform:rotate(-3deg);z-index:3}
+.sticker{position:absolute;left:-2%;bottom:0;width:34%;min-width:128px;aspect-ratio:1/1;border-radius:50%;background:#1F1410;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-8deg);z-index:4;box-shadow:0 0 0 5px #FFC72C,0 16px 30px rgba(0,0,0,.35);outline:2px dashed rgba(255,199,44,.6);outline-offset:-11px}
+.st-top{font-size:clamp(11px,1.2vw,13px);font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:#FFFFFF}
+.st-big{font-family:'Anton',sans-serif;font-size:clamp(28px,3.8vw,42px);line-height:1.05;letter-spacing:.5px;color:#FFC72C}
+.st-small{font-size:clamp(11px,1.2vw,13px);font-weight:700;color:#FFFFFF;margin-top:5px;padding-top:5px;border-top:1.5px solid rgba(255,255,255,.35)}
+.halal-card{position:absolute;right:-1%;bottom:-1%;width:16%;min-width:64px;aspect-ratio:1/1;border-radius:50%;background:#FFFFFF;box-shadow:0 10px 22px rgba(60,10,5,.3);z-index:5;display:flex;align-items:center;justify-content:center}
+.halal-card img{height:72%;width:auto;display:block}
+.leaf{position:absolute}
+.leaf-1{width:18%;left:50%;top:-2%;transform:rotate(30deg);z-index:3}
+.leaf-2{width:14%;right:-2%;bottom:34%;transform:rotate(-140deg);z-index:4}
+.marquee{background:#FFC72C;color:#1F1410;overflow:hidden;transform:rotate(-1.5deg);margin:0 -40px;border-top:3px solid #1F1410;border-bottom:3px solid #1F1410;box-shadow:0 10px 0 #1F1410,0 18px 26px rgba(0,0,0,.28)}
+.marquee-track{display:flex;align-items:center;width:max-content;animation:txq-scroll 32s linear infinite}
+.marquee-track span{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:clamp(20px,2.6vw,28px);padding:12px 0;white-space:nowrap;letter-spacing:1px}
+.marquee-track i{width:12px;height:12px;border-radius:50%;background:#D7261E;margin:0 22px;flex-shrink:0}
+@keyframes txq-scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee-track{animation:none}.btn{transition:none}}
+body{font-family:'Figtree',system-ui,sans-serif}
+.cat-nav{display:flex;gap:8px;overflow-x:auto;justify-content:center;flex-wrap:wrap;position:sticky;top:68px;z-index:10;background:#FFF8EC;padding:10px 0}
+.cat-nav a{flex-shrink:0;text-decoration:none;color:#1F1410;font-weight:700;font-size:14px;padding:10px 16px;border-radius:999px;border:2px solid #1F1410;min-height:44px;display:flex;align-items:center}
+.cat-nav a:hover{background:#1F1410;color:#FFC72C}
+.menu-cat{display:flex;flex-direction:column;gap:20px;scroll-margin-top:140px}
+.cat-title{margin:12px 0 0;font-family:'Anton',sans-serif;font-weight:400;font-size:28px;letter-spacing:.5px;display:flex;align-items:baseline;gap:12px;border-bottom:3px solid #1F1410;padding-bottom:8px}
+.cat-title span{font-family:'Figtree',sans-serif;font-size:13px;font-weight:700;color:#6B5A4E;letter-spacing:0}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:24px;row-gap:88px;padding-top:72px}
+.menu-card{background:#FFFFFF;border-radius:28px;padding:92px 20px 20px;position:relative;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(80,40,10,.08);text-align:center}
+.mc-img{position:absolute;left:50%;top:-72px;transform:translateX(-50%);width:152px;height:152px;border-radius:50%;border:8px solid #FFC72C;background:#FFF1D0;object-fit:cover;box-shadow:0 10px 22px rgba(80,40,10,.18)}
+.mc-noimg{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:12px;font-weight:700;color:#B01C16}
+.mc-body{display:flex;flex-direction:column;gap:8px;flex:1}
+.mc-name{margin:0;font-size:18px;font-weight:700;line-height:1.3}
+.mc-desc{margin:0;font-size:14px;line-height:1.55;color:#5C4B40}
+.mc-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:10px}
+.price{background:#FFC72C;color:#1F1410;border-radius:999px;padding:7px 13px;font-size:14px;font-weight:700}
+.mc-wa{background:#2F9E44;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:13px;padding:10px 16px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+@media (max-width:599px){
+.deco-leaf{display:none}
+.cat-nav{justify-content:flex-start;flex-wrap:nowrap;margin:0 -20px;padding:10px 20px}
+.menu-grid{grid-template-columns:1fr;gap:14px;row-gap:14px;padding-top:0}
+.menu-card{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:start;padding:14px;text-align:left;border-radius:22px}
+.mc-img{position:static;transform:none;width:96px;height:96px;border-width:5px}
+.mc-name{font-size:16px}
+.mc-desc{font-size:13px}
+}
+@media (max-width:599px){
+section[style*="padding: 80px 20px"],section[style*="padding: 72px 20px"]{padding-top:56px !important;padding-bottom:56px !important}
+.mock-label{font-size:10px !important;padding:5px 8px !important}
+.hero{padding-top:20px}
+.hero-inner{gap:28px;padding-bottom:44px}
+.hero-copy{gap:16px}
+.hero-ctas{display:grid;grid-template-columns:1fr;gap:10px;width:100%}
+.hero-ctas .btn{justify-content:center;width:100%;box-sizing:border-box}
+.hero-trust{display:grid;grid-template-columns:1fr;gap:8px;width:100%;font-size:13px}
+.hero-art{order:-1;flex:0 0 auto;max-width:290px;margin:0 auto}
+.hero-title{font-size:48px}
+.sticker{min-width:104px;width:36%;outline-width:1.5px;outline-offset:-7px;box-shadow:0 0 0 4px #FFC72C,0 10px 20px rgba(0,0,0,.3)}
+.st-top{font-size:9px;letter-spacing:1.6px}
+.st-big{font-size:25px;line-height:1}
+.st-small{font-size:10px;margin-top:3px;padding-top:0;border-top:0}
+.halal-card{min-width:52px}
+.why-grid,.step-grid{gap:12px !important}
+.why-card,.step-card{display:grid !important;grid-template-columns:48px 1fr;column-gap:14px !important;row-gap:4px !important;padding:16px !important;align-items:start}
+.why-card>span,.step-card>span{grid-row:span 2;width:48px !important;height:48px !important;font-size:20px !important}
+.why-card h3,.step-card h3{font-size:16px !important;align-self:center}
+.why-card p,.step-card p{font-size:14px !important;grid-column:2}
+.step-card{border-width:1.5px !important}
+.occ-grid{grid-template-columns:1fr 1fr !important;gap:12px !important}
+.occ-card{padding:18px 10px !important;gap:10px !important}
+.occ-card>span{width:56px !important;height:56px !important}
+.occ-card h3{font-size:15px !important}
+.cta-sun{width:120px !important;height:120px !important;right:-56px !important;top:-56px !important}
+.cta-moon{width:120px !important;height:120px !important;left:-50px !important;bottom:-60px !important}
+}
+#menu,#cara-pesan,#faq,#lokasi{scroll-margin-top:68px}
+.qty-box{display:flex;justify-content:flex-end;margin-left:auto}
+.add-btn{background:#2F9E44;color:#FFFFFF;border:0;font:inherit;font-weight:700;font-size:13px;padding:10px 16px;border-radius:999px;min-height:44px;cursor:pointer}
+.stepper{display:flex;align-items:center;background:#FFF1D0;border-radius:999px;padding:3px}
+.stepper button{width:38px;height:38px;border:0;border-radius:50%;background:#FFFFFF;color:#1F1410;font:inherit;font-size:20px;font-weight:700;line-height:1;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.stepper button:hover{background:#FFC72C}
+.stepper input{width:38px;border:0;background:transparent;text-align:center;font:inherit;font-weight:800;font-size:15px;color:#1F1410;-moz-appearance:textfield;appearance:textfield}
+.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.cart-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;max-width:620px;margin:0 auto;background:#1F1410;color:#FFFFFF;border-radius:20px;padding:10px 10px 10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 16px 36px rgba(0,0,0,.35)}
+.cart-bar[hidden]{display:none}
+.cb-info{display:flex;flex-direction:column;gap:2px;min-width:0}
+.cb-count{display:flex;align-items:center;gap:8px;font-weight:800;font-size:16px;color:#FFC72C}
+.cb-sub{font-size:12px;color:#E9DCCB}
+.cb-open{border:0;background:#FFC72C;color:#1F1410;font:inherit;font-weight:800;font-size:14px;padding:12px 16px;border-radius:14px;min-height:44px;cursor:pointer;white-space:nowrap}
+.has-cart .wa-float{display:none !important}
+.has-cart .mock-label{bottom:90px !important}
+dialog.cart{border:0;padding:0;width:100%;max-width:560px;max-height:90vh;margin:auto auto 0;border-radius:24px 24px 0 0;background:#FFF8EC;color:#1F1410;font-family:'Figtree',system-ui,sans-serif;overflow:hidden}
+dialog.cart[open]{display:flex;flex-direction:column}
+dialog.cart[open]{animation:cart-up .34s cubic-bezier(.2,.85,.25,1)}
+dialog.cart[open]::backdrop{animation:cart-fade .28s ease}
+dialog.cart.closing{animation:cart-down .24s ease-in forwards}
+dialog.cart.closing::backdrop{animation:cart-fade-out .24s ease-in forwards}
+@media (min-width:860px){dialog.cart[open]{animation-name:cart-pop;animation-duration:.26s}dialog.cart.closing{animation-name:cart-pop-out;animation-duration:.18s}}
+@keyframes cart-up{from{transform:translateY(100%)}to{transform:none}}
+@keyframes cart-down{from{transform:none}to{transform:translateY(100%)}}
+@keyframes cart-pop{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes cart-pop-out{to{opacity:0;transform:translateY(12px) scale(.97)}}
+@keyframes cart-fade{from{opacity:0}to{opacity:1}}
+@keyframes cart-fade-out{to{opacity:0}}
+.cart-bar{animation:bar-in .32s cubic-bezier(.2,.85,.25,1)}
+@keyframes bar-in{from{transform:translateY(140%);opacity:0}to{transform:none;opacity:1}}
+.cb-count.bump{animation:bump .35s ease}
+@keyframes bump{40%{transform:scale(1.18)}100%{transform:none}}
+dialog.cart[open] .cart-list li{animation:item-in .3s ease both}
+dialog.cart[open] .cart-list li:nth-child(2){animation-delay:.04s}
+dialog.cart[open] .cart-list li:nth-child(3){animation-delay:.08s}
+dialog.cart[open] .cart-list li:nth-child(n+4){animation-delay:.12s}
+@keyframes item-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){dialog.cart[open],dialog.cart[open]::backdrop,dialog.cart.closing,.cart-bar,.cb-count.bump,dialog.cart[open] .cart-list li{animation:none}}
+dialog.cart::backdrop{background:rgba(31,20,16,.6)}
+@media (min-width:860px){dialog.cart{margin:auto;border-radius:24px}}
+.cart-top{padding:18px 20px 14px;border-bottom:1px solid #F1E3C8;flex-shrink:0}
+.cart-head{display:flex;align-items:center;justify-content:space-between}
+.cart-head h2{margin:0;font-family:'Anton',sans-serif;font-weight:400;font-size:28px;letter-spacing:.5px}
+.cart-x{width:44px;height:44px;border:0;border-radius:50%;background:#FFFFFF;color:#1F1410;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.cart-progress{margin-top:10px}
+.cp-text{font-size:13px;font-weight:700;color:#4A3B31;margin-bottom:6px}
+.cp-track{height:10px;border-radius:999px;background:#F1E3C8;overflow:hidden}
+.cp-fill{height:100%;width:0;background:#2F9E44;border-radius:999px;transition:width .25s ease}
+.cart-body{flex:1;min-height:0;overflow-y:auto;padding:16px 20px 18px;display:flex;flex-direction:column;gap:10px}
+.list-head{display:flex;align-items:center;justify-content:space-between}
+.list-head h3{margin:0;font-size:16px;font-weight:800}
+.cart-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.cart-list li{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#FFFFFF;border-radius:14px;padding:10px 10px 10px 14px}
+.ci-info{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ci-info strong{font-size:15px}
+.ci-info span{font-size:13px;color:#5C4B40}
+.stepper.small button{width:34px;height:34px;font-size:18px}
+.stepper.small input{width:38px}
+.cart-empty{margin:0;font-size:15px;color:#5C4B40}
+.cart-foot{flex-shrink:0;background:#FFFFFF;border-top:1px solid #F1E3C8;padding:12px 20px 16px;display:flex;flex-direction:column;gap:6px;box-shadow:0 -8px 20px rgba(80,40,10,.06)}
+.foot-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sum{display:flex;flex-direction:column;font-size:13px;color:#5C4B40;line-height:1.3}
+.sum strong{color:#1F1410}
+.sum-total{font-size:20px;font-weight:800}
+.cf-note{margin:0;font-size:13px;color:#5C4B40}
+.cf-warn{margin:0;font-size:13px;font-weight:700;color:#B01C16}
+.cf-send{border:0;background:#2F9E44;color:#FFFFFF;font:inherit;font-weight:800;font-size:15px;padding:14px 20px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;white-space:nowrap;min-height:48px}
+.cart-form{background:#FFFFFF;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:14px;margin-top:6px}
+.cart-form [hidden]{display:none !important}
+.cart-form h3{margin:0;font-size:17px;font-weight:800}
+.ff{display:flex;flex-direction:column;gap:6px;min-width:0;border:0;margin:0;padding:0}
+.ff label,.ff legend{font-size:14px;font-weight:700;color:#1F1410;padding:0}
+.ff .opt{font-weight:500;color:#6B5A4E}
+.ff input[type=text],.ff input[type=date],.ff input[type=time],.ff textarea{font:inherit;font-size:16px;color:#1F1410;background:#FFFBF3;border:1.5px solid #E6D3B0;border-radius:12px;padding:11px 12px;min-height:46px;width:100%;box-sizing:border-box}
+.ff textarea{resize:vertical;min-height:84px}
+.ff input:focus,.ff textarea:focus{outline:none;border-color:#2F9E44;box-shadow:0 0 0 3px rgba(47,158,68,.18)}
+.ff [aria-invalid=true]{border-color:#B01C16}
+.ferr{margin:0;font-size:13px;font-weight:600;color:#B01C16}
+.ff-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg-row label{position:relative;cursor:pointer}
+.seg-row input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg-row span{display:flex;align-items:center;justify-content:center;min-height:46px;border:1.5px solid #E6D3B0;border-radius:12px;background:#FFFFFF;font-weight:700;font-size:15px}
+.seg-row input:checked+span{border-color:#2F9E44;background:#E8F5EA;color:#1E7A34}
+.seg-row input:focus-visible+span{box-shadow:0 0 0 3px rgba(47,158,68,.3)}
+.pickup-note{margin:-4px 0 0;font-size:13px;color:#4A3B31;background:#FFF1D0;border-radius:10px;padding:10px 12px}
+.cf-send:disabled{background:#E6DCCD;color:#6B5A4E;cursor:not-allowed;transform:none}
+.cf-clear{border:0;background:transparent;color:#5C4B40;font:inherit;font-size:13px;font-weight:600;text-decoration:underline;cursor:pointer;min-height:44px;padding:0 4px}
+@media (prefers-reduced-motion:reduce){.cp-fill{transition:none}}
+</style>
+</head>
+<body>
+<div style="font-family: 'Figtree', system-ui, sans-serif; color: #1F1410; background: #FFF8EC; overflow-x: hidden; position: relative">
+
+<!-- HEADER -->
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(255,248,236,0.94); border-bottom: 1px solid #F1E3C8">
+<div style="max-width: 1160px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1F1410">
+<img src="logo-txq.svg" alt="" width="44" height="44" style="width: 44px; height: 44px; display: block; flex-shrink: 0">
+<span style="display: flex; flex-direction: column; line-height: 1.1">
+<span style="font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: 20px">Tranxquill</span>
+<span style="font-size: 11px; color: #6B5A4E; font-weight: 600; letter-spacing: 0.6px">VIET-THAI STREET FOOD</span>
+</span>
+</a>
+<nav class="nav-links" style="gap: 28px; align-items: center; font-size: 15px; font-weight: 600">
+<a href="#menu" style="color: #1F1410; text-decoration: none">Menu</a>
+<a href="#cara-pesan" style="color: #1F1410; text-decoration: none">Cara Pesan</a>
+<a href="#faq" style="color: #1F1410; text-decoration: none">FAQ</a>
+<a href="#lokasi" style="color: #1F1410; text-decoration: none">Lokasi</a>
+</nav>
+<a class="btn hdr-cta" href="#menu" style="background: #D7261E; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 14px; padding: 12px 18px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: flex; align-items: center; gap: 8px; white-space: nowrap">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg>
+Pesan
+</a>
+</div>
+</header>
+
+<!-- 1. HERO -->
+<section id="top" class="hero">
+<div class="hero-inner">
+<div class="hero-copy">
+<span class="hero-chip"><span class="chip-ico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h18"></path><path d="M5 11a7 7 0 0 0 14 0"></path><path d="M9 4.5c0 1 1 1.5 1 2.5M14 4.5c0 1 1 1.5 1 2.5"></path></svg></span>Catering · Viet-Thai Street Food · Tebet</span>
+<h1 class="hero-title"><span class="ht-yellow">Catering</span> <span>Viet-Thai</span> <span class="ht-small">untuk Kantor &amp; Acara</span></h1>
+<p class="hero-sub">Tom yum, pad thai, dan Thai tea favorit Tebet, siap untuk kantor dan acaramu.</p>
+<p class="halal-note">Tanpa babi · lard · alkohol · angciu</p>
+<div class="hero-ctas">
+<a class="btn btn-yellow" href="#menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg>Pesan Sekarang</a>
+<a class="btn btn-ghost" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>Tanya via WhatsApp</a>
+</div>
+<ul class="hero-trust">
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="#FFC72C" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"></path></svg>4.4 di Google · 700+ ulasan</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>Setiap hari 11.00–24.00</li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5.5"></path></svg>Minimal 30 porsi</li>
+</ul>
+</div>
+
+<div class="hero-art">
+<div class="art-sun"></div>
+<div class="photo photo-a"><img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/efef3c0a-12b7-4b45-8c7f-93920e62eec3_Go-Food-Merchant_20260928_222208.jpeg?auto=format&amp;w=640" alt=""></div>
+<div class="photo photo-b"><img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/eb7f4849-1714-4168-ac50-622199ec3082_Go-Food-Merchant_20260928_221120.jpeg?auto=format&amp;w=480" alt=""></div>
+<div class="photo photo-c"><img src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/7f53f140-0088-4f93-9531-6dafc3db2bb1_Go-Biz_20260106_161545.jpeg?auto=format&amp;w=480" alt=""></div>
+<div class="sticker"><span class="st-top">Mulai</span><span class="st-big">Rp35rb</span><span class="st-small">per porsi</span></div>
+<div class="halal-card"><img src="halal-indonesia.png" alt="Logo Halal Indonesia" width="205" height="360"></div>
+<svg class="leaf leaf-1" aria-hidden="true" viewBox="0 0 100 100"><path d="M10 90 C10 40 40 10 90 10 C90 60 60 90 10 90Z" fill="#3DB656"></path><path d="M14 86 L74 26" stroke="#1E7A34" stroke-width="3"></path></svg>
+<svg class="leaf leaf-2" aria-hidden="true" viewBox="0 0 100 100"><path d="M10 90 C10 40 40 10 90 10 C90 60 60 90 10 90Z" fill="#2F9E44"></path><path d="M14 86 L74 26" stroke="#1E7A34" stroke-width="3"></path></svg>
+</div>
+</div>
+
+<div class="marquee" aria-hidden="true">
+<div class="marquee-track">
+<span>Tom Yum</span><i></i><span>Pad Thai</span><i></i><span>Pad Kra Pao</span><i></i><span>Buncha Hanoi</span><i></i><span>Pho Moo Ping</span><i></i><span>Salted Egg</span><i></i><span>Cha Gio</span><i></i><span>Mangga Sticky Rice</span><i></i><span>Thai Tea</span><i></i>
+<span>Tom Yum</span><i></i><span>Pad Thai</span><i></i><span>Pad Kra Pao</span><i></i><span>Buncha Hanoi</span><i></i><span>Pho Moo Ping</span><i></i><span>Salted Egg</span><i></i><span>Cha Gio</span><i></i><span>Mangga Sticky Rice</span><i></i><span>Thai Tea</span><i></i>
+</div>
+</div>
+</section>
+
+<!-- 2. KENAPA TRANXQUILL -->
+<section style="padding: 72px 20px; background: #FFFFFF">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
+<span style="font-size: 13px; font-weight: 700; color: #1E7A34; letter-spacing: 1.5px">KENAPA TRANXQUILL?</span>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.1; max-width: 720px">Enak buat semua, aman buat semua tamu</h2>
+</div>
+<div class="why-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 20px">
+<div class="why-card" style="background: #FFF8EC; border-radius: 24px; padding: 28px 24px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 56px; height: 56px; border-radius: 16px; background: #D7261E; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg></span>
+<h3 style="margin: 0; font-size: 19px; font-weight: 700">Halal, tenang untuk semua tamu</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A3B31">Tanpa babi, lard, alkohol, dan angciu. Sertifikat halal: [isi nomor sertifikat BPJPH].</p>
+</div>
+<div class="why-card" style="background: #FFF8EC; border-radius: 24px; padding: 28px 24px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 56px; height: 56px; border-radius: 16px; background: #FFC72C; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1F1410" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18a9 9 0 0 1-18 0z"></path><path d="M8 8c0-2 1-3 2-4M12 8c0-2 1-3 2-4M16 8c0-2 1-3 2-4"></path></svg></span>
+<h3 style="margin: 0; font-size: 19px; font-weight: 700">Rasa autentik Viet-Thai</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A3B31">Asam, pedas, gurih, dan segar khas street food Bangkok dan Hanoi, dimasak dari dapur kami di Tebet.</p>
+</div>
+<div class="why-card" style="background: #FFF8EC; border-radius: 24px; padding: 28px 24px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 56px; height: 56px; border-radius: 16px; background: #2F9E44; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"></path></svg></span>
+<h3 style="margin: 0; font-size: 19px; font-weight: 700">Rating 4.4 di Google</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A3B31">Dinilai 4.4 dari 700+ ulasan pengunjung di Google Maps.</p>
+</div>
+<div class="why-card" style="background: #FFF8EC; border-radius: 24px; padding: 28px 24px; display: flex; flex-direction: column; gap: 12px">
+<span style="width: 56px; height: 56px; border-radius: 16px; background: #1F1410; display: flex; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><circle cx="17" cy="9" r="2.5"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.8 6 5.5"></path></svg></span>
+<h3 style="margin: 0; font-size: 19px; font-weight: 700">Siap untuk rombongan</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A3B31">Mulai 30 porsi, pas untuk meeting, arisan, sampai acara besar. Menu bisa diatur sesuai jumlah tamu.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 3. MENU -->
+<section id="menu" style="padding: 80px 20px; position: relative">
+<svg class="deco-leaf" style="position: absolute; right: -40px; top: 40px; width: 150px; transform: rotate(160deg)" viewBox="0 0 100 100" aria-hidden="true"><path d="M10 90 C10 40 40 10 90 10 C90 60 60 90 10 90Z" fill="#2F9E44"></path><path d="M14 86 L74 26" stroke="#1E7A34" stroke-width="3"></path></svg>
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; position: relative">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
+<span style="font-size: 13px; font-weight: 700; color: #1E7A34; letter-spacing: 1.5px">MENU LENGKAP</span>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.1">Pilih menu untuk acaramu</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A3B31; max-width: 560px">17 menu Viet-Thai, semuanya bisa dipesan untuk catering. Campur beberapa menu dalam satu pesanan juga bisa.</p>
+</div>
+<nav class="cat-nav" aria-label="Kategori menu">
+<a href="#cat-kuah">Mi Kuah & Pho</a>
+<a href="#cat-goreng">Mi Goreng & Nasi</a>
+<a href="#cat-pembuka">Pembuka & Salad</a>
+<a href="#cat-manis">Penutup & Minuman</a>
+</nav>
+<div class="menu-cat" id="cat-kuah">
+<h3 class="cat-title">Mi Kuah & Pho<span>5 menu</span></h3>
+<div class="menu-grid">
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/8a88e06b-7960-424f-95fc-ec37472b4ffb_Go-Food-Merchant_20260928_223140.jpeg?auto=format&amp;w=400" alt="Tom Yum Oho Noodle Shrimp" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Tom Yum Oho Noodle Shrimp</h4>
+<p class="mc-desc">Mi kuah tom yum khas Tranxquill dengan dua udang bakar bumbu Thailand.</p>
+<div class="mc-foot">
+<span class="price">Rp78.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Tom%20Yum%20Oho%20Noodle%20Shrimp">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/a9e6d936-2619-48d0-9a70-a51c82ed1648_Go-Food-Merchant_20260928_221706.jpeg?auto=format&amp;w=400" alt="Tom Yum Oho Noodle Beef" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Tom Yum Oho Noodle Beef</h4>
+<p class="mc-desc">Mi kuah tom yum khas Tranxquill dengan daging sapi bakar bumbu Thailand.</p>
+<div class="mc-foot">
+<span class="price">Rp78.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Tom%20Yum%20Oho%20Noodle%20Beef">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/efef3c0a-12b7-4b45-8c7f-93920e62eec3_Go-Food-Merchant_20260928_222208.jpeg?auto=format&amp;w=400" alt="Tom Yum Ultimate" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Tom Yum Ultimate</h4>
+<p class="mc-desc">Mi kuah tom yum dengan dua udang bakar dan sapi serai bakar ala Vietnam yang manis gurih.</p>
+<div class="mc-foot">
+<span class="price">Rp105.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Tom%20Yum%20Ultimate">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/b959cb25-7525-4378-be10-6af8c94b8599_Go-Food-Merchant_20260928_222044.jpeg?auto=format&amp;w=400" alt="Pho Moo Ping" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Pho Moo Ping</h4>
+<p class="mc-desc">Pho dengan irisan daging sapi dan sate sapi wagyu moo ping ala Thailand.</p>
+<div class="mc-foot">
+<span class="price">Rp95.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Pho%20Moo%20Ping">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/86959bfb-4312-43ef-8010-619d2d5e4efb_Go-Food-Merchant_20260928_223535.jpeg?auto=format&amp;w=400" alt="Buncha Hanoi" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Buncha Hanoi</h4>
+<p class="mc-desc">Bihun dan daging sapi bakar bumbu Vietnam dalam kuah asam manis gurih, disajikan dengan cha gio.</p>
+<div class="mc-foot">
+<span class="price">Rp78.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Buncha%20Hanoi">Pesan</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="menu-cat" id="cat-goreng">
+<h3 class="cat-title">Mi Goreng & Nasi<span>5 menu</span></h3>
+<div class="menu-grid">
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/7891ac96-a422-423b-9818-3bd7b3a5ebe9_Go-Food-Merchant_20260928_222957.jpeg?auto=format&amp;w=400" alt="Pad Thai Shrimp" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Pad Thai Shrimp</h4>
+<p class="mc-desc">Mi goreng pad thai asam, gurih, dan pedas dengan topping udang bakar Thailand.</p>
+<div class="mc-foot">
+<span class="price">Rp70.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Pad%20Thai%20Shrimp">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/eb7f4849-1714-4168-ac50-622199ec3082_Go-Food-Merchant_20260928_221120.jpeg?auto=format&amp;w=400" alt="Pad Thai Beef" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Pad Thai Beef</h4>
+<p class="mc-desc">Mi goreng pad thai asam, gurih, dan pedas dengan topping daging bakar.</p>
+<div class="mc-foot">
+<span class="price">Rp78.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Pad%20Thai%20Beef">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/d52d75e3-fbd9-4bde-a3d9-1f8032fff73e_Go-Food-Merchant_20260928_221515.jpeg?auto=format&amp;w=400" alt="Pad Kra Pao Beef" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Pad Kra Pao Beef</h4>
+<p class="mc-desc">Oseng daging sapi pedas dengan kemangi Thailand dan telur setengah matang yang lumer.</p>
+<div class="mc-foot">
+<span class="price">Rp60.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Pad%20Kra%20Pao%20Beef">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/681218b5-3bf8-450f-9e94-54eaa59b3b5f_Go-Food-Merchant_20260706_144909.jpeg?auto=format&amp;w=400" alt="Salted Egg Chicken" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Salted Egg Chicken</h4>
+<p class="mc-desc">Ayam goreng garing berbalut saus telur asin, daun kari, dan cabai rawit, dengan nasi dan telur.</p>
+<div class="mc-foot">
+<span class="price">Rp55.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Salted%20Egg%20Chicken">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/151b4ff4-2c3c-413e-a102-100c34ec4406_Go-Food-Merchant_20260706_144257.jpeg?auto=format&amp;w=400" alt="Salted Egg Shrimp" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Salted Egg Shrimp</h4>
+<p class="mc-desc">Udang goreng garing berbalut saus telur asin, daun kari, dan cabai rawit, dengan nasi dan telur.</p>
+<div class="mc-foot">
+<span class="price">Rp65.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Salted%20Egg%20Shrimp">Pesan</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="menu-cat" id="cat-pembuka">
+<h3 class="cat-title">Pembuka & Salad<span>3 menu</span></h3>
+<div class="menu-grid">
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/8757985c-35e9-4821-8403-cfdf9609fec6_Go-Food-Merchant_20260106_162735.jpeg?auto=format&amp;w=400" alt="Cha Gio" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Cha Gio</h4>
+<p class="mc-desc">Lumpia goreng ala Vietnam isi ayam cincang, jamur kuping, bihun, dan wortel.</p>
+<div class="mc-foot">
+<span class="price">Rp35.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Cha%20Gio">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<span class="mc-img mc-noimg" role="img" aria-label="Foto belum tersedia"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#B01C16" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h3l2-3h8l2 3h3v11H3z"></path><circle cx="12" cy="13" r="4"></circle></svg>[foto]</span>
+<div class="mc-body">
+<h4 class="mc-name">Goi Cuon</h4>
+<p class="mc-desc">Lumpia kulit beras isi sayuran segar dan udang.</p>
+<div class="mc-foot">
+<span class="price">Rp42.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Goi%20Cuon">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/63969b6b-1a5b-4a54-a50a-fde46d130b69_Go-Food-Merchant_20260106_162902.jpeg?auto=format&amp;w=400" alt="Som Tam" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Som Tam</h4>
+<p class="mc-desc">Salad pepaya muda yang manis, asam, dan segar khas Thailand.</p>
+<div class="mc-foot">
+<span class="price">Rp35.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Som%20Tam">Pesan</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="menu-cat" id="cat-manis">
+<h3 class="cat-title">Penutup & Minuman<span>4 menu</span></h3>
+<div class="menu-grid">
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/dc5872f3-0296-400c-9a1c-8b5337c76ded_Go-Food-Merchant_20260928_222432.jpeg?auto=format&amp;w=400" alt="Mangga Sticky Rice" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Mangga Sticky Rice</h4>
+<p class="mc-desc">Ketan pulen, irisan mangga manis, dan siraman saus santan yang gurih.</p>
+<div class="mc-foot">
+<span class="price">Rp45.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Mangga%20Sticky%20Rice">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/7f53f140-0088-4f93-9531-6dafc3db2bb1_Go-Biz_20260106_161545.jpeg?auto=format&amp;w=400" alt="Thai Tea" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Thai Tea</h4>
+<p class="mc-desc">Teh susu Thailand yang milky dan creamy.</p>
+<div class="mc-foot">
+<span class="price">Rp30.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Thai%20Tea">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/6a8a8cc1-4bf5-4dcd-9fd1-bc4ef47f04f8_Go-Biz_20260106_161641.jpeg?auto=format&amp;w=400" alt="Es Sonkit" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Es Sonkit</h4>
+<p class="mc-desc">Es jeruk kasturi asam segar dengan buah kering kiamboy.</p>
+<div class="mc-foot">
+<span class="price">Rp30.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Es%20Sonkit">Pesan</a>
+</div>
+</div>
+</article>
+<article class="menu-card">
+<img class="mc-img" src="https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/07cfb2dd-e34d-419c-8eb1-948bbcedca9c_Go-Food-Merchant_20260106_161739.jpeg?auto=format&amp;w=400" alt="Es Jeruk" width="152" height="152" loading="lazy">
+<div class="mc-body">
+<h4 class="mc-name">Es Jeruk</h4>
+<p class="mc-desc">Es jeruk segar yang asam manis.</p>
+<div class="mc-foot">
+<span class="price">Rp22.000</span>
+<a class="btn mc-wa" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering%20menu%20Es%20Jeruk">Pesan</a>
+</div>
+</div>
+</article>
+</div>
+</div>
+<p style="margin: 0; text-align: center; font-size: 13px; color: #6B5A4E">Harga per porsi sesuai GoFood (Desember 2026). Harga catering bisa berbeda. [konfirmasi harga catering ke Tranxquill]</p>
+</div>
+</section>
+
+<!-- 5. CARA PESAN -->
+<section id="cara-pesan" style="padding: 80px 20px; background: #FFFFFF">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
+<span style="font-size: 13px; font-weight: 700; color: #1E7A34; letter-spacing: 1.5px">CARA PESAN</span>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.1">Tiga langkah, beres</h2>
+</div>
+<div class="step-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 24px">
+<div class="step-card" style="display: flex; flex-direction: column; gap: 14px; padding: 28px; border-radius: 24px; border: 2px solid #F1E3C8">
+<span style="width: 56px; height: 56px; border-radius: 50%; background: #D7261E; color: #FFFFFF; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: 24px; display: flex; align-items: center; justify-content: center">1</span>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">Pilih menu</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A3B31">Masukkan menu favorit ke keranjang dan atur jumlah porsinya (minimal 30 porsi). Belum yakin? Ceritakan acaranya, kami bantu pilihkan.</p>
+</div>
+<div class="step-card" style="display: flex; flex-direction: column; gap: 14px; padding: 28px; border-radius: 24px; border: 2px solid #F1E3C8">
+<span style="width: 56px; height: 56px; border-radius: 50%; background: #FFC72C; color: #1F1410; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: 24px; display: flex; align-items: center; justify-content: center">2</span>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">Chat WhatsApp</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A3B31">Kirim pesanan dari keranjang ke WhatsApp 0811-1889-478, lengkapi tanggal, jam, dan alamat. Kami konfirmasi menu dan totalnya.</p>
+</div>
+<div class="step-card" style="display: flex; flex-direction: column; gap: 14px; padding: 28px; border-radius: 24px; border: 2px solid #F1E3C8">
+<span style="width: 56px; height: 56px; border-radius: 50%; background: #2F9E44; color: #FFFFFF; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: 24px; display: flex; align-items: center; justify-content: center">3</span>
+<h3 style="margin: 0; font-size: 20px; font-weight: 700">Diantar atau diambil</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A3B31">Makanan diantar ke lokasi acara, atau ambil sendiri di outlet kami di Tebet Barat Raya.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 6. COCOK UNTUK -->
+<section style="padding: 80px 20px; position: relative">
+<svg class="deco-leaf" style="position: absolute; left: -36px; bottom: 30px; width: 130px; transform: rotate(20deg)" viewBox="0 0 100 100" aria-hidden="true"><path d="M10 90 C10 40 40 10 90 10 C90 60 60 90 10 90Z" fill="#2F9E44"></path><path d="M14 86 L74 26" stroke="#1E7A34" stroke-width="3"></path></svg>
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px; position: relative">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
+<span style="font-size: 13px; font-weight: 700; color: #1E7A34; letter-spacing: 1.5px">COCOK UNTUK</span>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.1">Acara apa pun, rasanya tetap juara</h2>
+</div>
+<div class="occ-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 20px">
+<div class="occ-card" style="background: #FFFFFF; border-radius: 24px; padding: 28px 22px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; box-shadow: 0 10px 26px rgba(80,40,10,0.07)">
+<span style="width: 72px; height: 72px; border-radius: 50%; background: #FFE9A8; display: flex; align-items: center; justify-content: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#B01C16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"></path></svg></span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 700">Meeting kantor</h3>
+</div>
+<div class="occ-card" style="background: #FFFFFF; border-radius: 24px; padding: 28px 22px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; box-shadow: 0 10px 26px rgba(80,40,10,0.07)">
+<span style="width: 72px; height: 72px; border-radius: 50%; background: #FFE9A8; display: flex; align-items: center; justify-content: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#B01C16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16v-7H4zM4 16h16M12 13V9M12 6.5c-1-1 0-2.5 0-3.5 1 1 1.5 2.5 0 3.5z"></path></svg></span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 700">Ulang tahun</h3>
+</div>
+<div class="occ-card" style="background: #FFFFFF; border-radius: 24px; padding: 28px 22px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; box-shadow: 0 10px 26px rgba(80,40,10,0.07)">
+<span style="width: 72px; height: 72px; border-radius: 50%; background: #FFE9A8; display: flex; align-items: center; justify-content: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#B01C16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><circle cx="5" cy="9" r="2"></circle><circle cx="19" cy="9" r="2"></circle><path d="M7 20c0-2.8 2.2-5 5-5s5 2.2 5 5M1.5 17c.3-2 1.7-3.5 3.5-3.5M22.5 17c-.3-2-1.7-3.5-3.5-3.5"></path></svg></span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 700">Arisan</h3>
+</div>
+<div class="occ-card" style="background: #FFFFFF; border-radius: 24px; padding: 28px 22px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; box-shadow: 0 10px 26px rgba(80,40,10,0.07)">
+<span style="width: 72px; height: 72px; border-radius: 50%; background: #FFE9A8; display: flex; align-items: center; justify-content: center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#B01C16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5"></path><path d="M12 17.5s-3-1.8-3-3.6a1.6 1.6 0 0 1 3-.8 1.6 1.6 0 0 1 3 .8c0 1.8-3 3.6-3 3.6z"></path></svg></span>
+<h3 style="margin: 0; font-size: 18px; font-weight: 700">Acara keluarga</h3>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ULASAN (placeholder) -->
+<section style="padding: 72px 20px; background: #1F1410; color: #FFFFFF">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 13px; font-weight: 700; color: #FFC72C; letter-spacing: 1.5px">KATA MEREKA DI GOOGLE</span>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: clamp(28px, 4vw, 40px); line-height: 1.1">4.4 dari 700+ ulasan</h2>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 12px">
+<div style="display: flex; gap: 4px" role="img" aria-label="Rating 4.4 dari 5">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="#FFC72C" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"></path></svg>
+<svg width="26" height="26" viewBox="0 0 24 24" fill="#FFC72C" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"></path></svg>
+<svg width="26" height="26" viewBox="0 0 24 24" fill="#FFC72C" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"></path></svg>
+<svg width="26" height="26" viewBox="0 0 24 24" fill="#FFC72C" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"></path></svg>
+<svg width="26" height="26" viewBox="0 0 24 24" fill="#6B5A4E" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"></path></svg>
+
+</div>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=Tranxquill%20Jl.%20Tebet%20Barat%20Raya%20No.34%20Jakarta" style="color: #FFC72C; font-weight: 700; font-size: 14px; text-decoration: none; display: flex; align-items: center; gap: 6px; min-height: 44px">Lihat ulasan terbaru di Google<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px">
+<figure style="margin: 0; background: #2E211B; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 16px">
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5E9DA">"[kutipan ulasan Google asli]"</blockquote>
+<figcaption style="font-size: 14px; color: #C9B8A6; font-weight: 600">[nama pengulas] · Google</figcaption>
+</figure>
+<figure style="margin: 0; background: #2E211B; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 16px">
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5E9DA">"[kutipan ulasan Google asli]"</blockquote>
+<figcaption style="font-size: 14px; color: #C9B8A6; font-weight: 600">[nama pengulas] · Google</figcaption>
+</figure>
+<figure style="margin: 0; background: #2E211B; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 16px">
+<blockquote style="margin: 0; font-size: 17px; line-height: 1.6; color: #F5E9DA">"[kutipan ulasan Google asli]"</blockquote>
+<figcaption style="font-size: 14px; color: #C9B8A6; font-weight: 600">[nama pengulas] · Google</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- 7. FAQ -->
+<section id="faq" style="padding: 80px 20px; background: #FFFFFF">
+<div style="max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
+<span style="font-size: 13px; font-weight: 700; color: #1E7A34; letter-spacing: 1.5px">FAQ</span>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.1">Yang sering ditanyakan</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<details style="background: #FFF8EC; border-radius: 18px; padding: 0 22px" open="">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 700; min-height: 44px">Minimal order berapa porsi?<svg class="faq-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D7261E" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0 0 20px; font-size: 15px; line-height: 1.6; color: #4A3B31">Minimal order catering 30 porsi. Untuk pesanan di bawah itu, kamu tetap bisa pesan lewat GoFood atau datang langsung.</p>
+</details>
+<details style="background: #FFF8EC; border-radius: 18px; padding: 0 22px">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 700; min-height: 44px">Harus pesan berapa hari sebelumnya?<svg class="faq-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D7261E" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0 0 20px; font-size: 15px; line-height: 1.6; color: #4A3B31">Sebaiknya pesan paling lambat [H-… hari] sebelum acara, supaya bahan dan tim dapur bisa disiapkan. Untuk rombongan besar, makin awal makin aman.</p>
+</details>
+<details style="background: #FFF8EC; border-radius: 18px; padding: 0 22px">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 700; min-height: 44px">Area antarnya ke mana saja?<svg class="faq-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D7261E" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0 0 20px; font-size: 15px; line-height: 1.6; color: #4A3B31">Kami melayani pengantaran ke [isi area antar]. Ongkos kirim [isi ketentuan ongkir]. Pesanan juga bisa diambil langsung di outlet Tebet Barat Raya No.34.</p>
+</details>
+<details style="background: #FFF8EC; border-radius: 18px; padding: 0 22px">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 700; min-height: 44px">Apakah menunya halal?<svg class="faq-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D7261E" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0 0 20px; font-size: 15px; line-height: 1.6; color: #4A3B31">Ya. Menu Tranxquill bersertifikat halal [isi nomor sertifikat BPJPH], dan semuanya dimasak tanpa babi, lard, alkohol, maupun angciu.</p>
+</details>
+<details style="background: #FFF8EC; border-radius: 18px; padding: 0 22px">
+<summary style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 700; min-height: 44px">Bisa request level pedas atau ganti menu?<svg class="faq-plus" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D7261E" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" style="flex-shrink: 0"><path d="M12 5v14M5 12h14"></path></svg></summary>
+<p style="margin: 0 0 20px; font-size: 15px; line-height: 1.6; color: #4A3B31">[Sesuaikan kebijakan] Sampaikan saja kebutuhanmu saat chat WhatsApp, kami bantu atur sebisanya.</p>
+</details>
+</div>
+</div>
+</section>
+
+<!-- 8. LOKASI -->
+<section id="lokasi" style="padding: 80px 20px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 28px; align-items: stretch">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 22px; justify-content: center">
+<span style="font-size: 13px; font-weight: 700; color: #1E7A34; letter-spacing: 1.5px">LOKASI</span>
+<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.1">Mampir ke dapur kami di Tebet</h2>
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: #D7261E; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span>
+<div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 16px">Alamat</strong><span style="font-size: 15px; line-height: 1.55; color: #4A3B31">Jl. Tebet Barat Raya No.34, Tebet, Jakarta Selatan (dekat Tebet Eco Park)</span></div>
+</div>
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: #FFC72C; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F1410" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg></span>
+<div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 16px">Jam buka</strong><span style="font-size: 15px; color: #4A3B31">Setiap hari, 11.00–24.00</span></div>
+</div>
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: #2F9E44; display: flex; align-items: center; justify-content: center; flex-shrink: 0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg></span>
+<div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 16px">WhatsApp pemesanan</strong><a href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering" style="font-size: 15px; font-weight: 600">0811-1889-478</a></div>
+</div>
+</div>
+<div style="flex: 1.3 1 380px; min-width: 0; min-height: 360px; border-radius: 28px; overflow: hidden; border: 4px solid #FFFFFF; box-shadow: 0 12px 30px rgba(80,40,10,0.12)">
+<iframe src="https://www.google.com/maps?q=Tranxquill%2C%20Jl.%20Tebet%20Barat%20Raya%20No.34%2C%20Tebet%2C%20Jakarta%20Selatan&amp;output=embed" title="Peta lokasi Tranxquill di Tebet" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen style="border: 0; width: 100%; height: 100%; min-height: 360px; display: block"></iframe>
+</div>
+</div>
+</section>
+
+<!-- 9. CTA PENUTUP -->
+<section style="padding: 20px 20px 80px">
+<div style="max-width: 1160px; margin: 0 auto; background: #D7261E; border-radius: 36px; padding: clamp(40px, 7vw, 80px) clamp(24px, 5vw, 64px); position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center; color: #FFFFFF">
+<div class="cta-sun" style="position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: #FFC72C; opacity: 0.95"></div>
+<div class="cta-moon" style="position: absolute; left: -60px; bottom: -90px; width: 220px; height: 220px; border-radius: 50%; background: #B01C16"></div>
+<svg class="deco-leaf" style="position: absolute; left: 8%; top: 14%; width: 70px; transform: rotate(-20deg)" viewBox="0 0 100 100" aria-hidden="true"><path d="M10 90 C10 40 40 10 90 10 C90 60 60 90 10 90Z" fill="#3DB656"></path><path d="M14 86 L74 26" stroke="#1E7A34" stroke-width="3"></path></svg>
+<h2 style="position: relative; margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; letter-spacing: 0.5px; font-size: clamp(34px, 6vw, 60px); line-height: 1.05; max-width: 760px">Pesan Catering Sekarang</h2>
+<p style="position: relative; margin: 0; font-size: clamp(16px, 1.8vw, 19px); line-height: 1.6; max-width: 560px; color: #FFEDE6">Pilih menu, atur jumlah porsinya, lalu kirim pesanan langsung ke WhatsApp kami.</p>
+<a class="btn" href="#menu" style="position: relative; background: #FFC72C; color: #1F1410; text-decoration: none; font-weight: 800; font-size: 18px; padding: 18px 32px; border-radius: 999px; display: flex; align-items: center; gap: 10px; box-shadow: 0 12px 28px rgba(0,0,0,0.2)">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg>
+Pilih Menu &amp; Pesan</a>
+<a href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering" style="position: relative; color: #FFFFFF; font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; display: flex; align-items: center">atau chat dulu di 0811-1889-478</a>
+</div>
+</section>
+
+<!-- 10. FOOTER -->
+<footer style="background: #1F1410; color: #E9DCCB; padding: 48px 20px 96px">
+<div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px; flex: 1 1 280px">
+<div style="display: flex; align-items: center; gap: 10px">
+<img src="logo-txq.svg" alt="" width="40" height="40" style="width: 40px; height: 40px; display: block; flex-shrink: 0">
+<strong style="font-family: 'Anton', sans-serif; font-weight: 400; font-size: 22px; color: #FFFFFF">Tranxquill</strong>
+</div>
+<span style="font-size: 14px; color: #C9B8A6">Viet-Thai Street Food · Halal [No. sertifikat BPJPH] · Tanpa babi, lard, alkohol &amp; angciu</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; flex: 1 1 260px; font-size: 14px; line-height: 1.6">
+<span>Jl. Tebet Barat Raya No.34, Tebet, Jakarta Selatan</span>
+<span>Setiap hari 11.00–24.00</span>
+<a href="https://www.instagram.com/tranxquill.id/" style="color: #FFC72C; font-weight: 700; text-decoration: none">Instagram @tranxquill.id</a>
+</div>
+</div>
+<div style="max-width: 1160px; margin: 28px auto 0; padding-top: 20px; border-top: 1px solid #3A2C25; font-size: 13px; color: #A8968A">© Tranxquill. Semua hak dilindungi.</div>
+</footer>
+
+<!-- Floating WhatsApp (HP) -->
+<a class="wa-float" href="https://wa.me/628111889478?text=Halo%20Tranxquill%2C%20saya%20mau%20tanya%20catering" aria-label="Chat Tranxquill via WhatsApp" style="position: fixed; right: 16px; bottom: 16px; z-index: 30; height: 56px; padding: 0 20px; border-radius: 999px; background: #2F9E44; color: #FFFFFF; text-decoration: none; font-weight: 700; font-size: 15px; align-items: center; gap: 8px; box-shadow: 0 12px 26px rgba(30,122,52,0.4)">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>
+Chat</a>
+
+<!-- Label mockup -->
+<div class="mock-label" style="position: fixed; left: 12px; bottom: 16px; z-index: 31; background: rgba(31,20,16,0.88); color: #FFFFFF; font-size: 11px; font-weight: 600; padding: 7px 11px; border-radius: 8px; letter-spacing: 0.3px">Contoh tampilan oleh Webkuni</div>
+
+</div>
+<!-- KERANJANG -->
+<div class="cart-bar" id="cartBar" hidden>
+<div class="cb-info">
+<span class="cb-count"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg><span id="cbPorsi">0 porsi</span></span>
+<span class="cb-sub" id="cbSub">Kurang 30 porsi lagi</span>
+</div>
+<button type="button" class="cb-open" id="cartOpen">Lihat keranjang <span id="cbTotal"></span></button>
+</div>
+
+<dialog class="cart" id="cartDialog" aria-labelledby="cartTitle">
+<div class="cart-top">
+<div class="cart-head">
+<h2 id="cartTitle">Keranjang catering</h2>
+<button type="button" class="cart-x" id="cartClose" aria-label="Tutup keranjang"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<div class="cart-progress">
+<div class="cp-text"><span id="cpText">0 dari minimal 30 porsi</span></div>
+<div class="cp-track"><div class="cp-fill" id="cpFill"></div></div>
+</div>
+</div>
+<div class="cart-body">
+<div class="list-head"><h3>Pesanan</h3><button type="button" class="cf-clear" id="cartClear">Kosongkan</button></div>
+<ul class="cart-list" id="cartList"></ul>
+<p class="cart-empty" id="cartEmpty">Keranjang masih kosong. Tambahkan menu dari daftar menu.</p>
+<form class="cart-form" id="cartForm" novalidate>
+<h3>Data pemesanan</h3>
+<div class="ff">
+<label for="fNama">Nama pemesan</label>
+<input id="fNama" name="nama" type="text" autocomplete="name" placeholder="Rina Wulandari" required>
+<p class="ferr" id="eNama" hidden>Isi nama pemesan.</p>
+</div>
+<div class="ff-row">
+<div class="ff">
+<label for="fTanggal">Tanggal acara</label>
+<input id="fTanggal" name="tanggal" type="date" required>
+<p class="ferr" id="eTanggal" hidden>Pilih tanggal acara.</p>
+</div>
+<div class="ff">
+<label for="fJam">Jam</label>
+<input id="fJam" name="jam" type="time" required>
+<p class="ferr" id="eJam" hidden>Pilih jam.</p>
+</div>
+</div>
+<fieldset class="ff seg">
+<legend>Pengambilan</legend>
+<div class="seg-row">
+<label><input type="radio" name="ambil" value="Diantar" checked><span>Diantar</span></label>
+<label><input type="radio" name="ambil" value="Ambil sendiri"><span>Ambil sendiri</span></label>
+</div>
+</fieldset>
+<div class="ff" id="alamatWrap">
+<label for="fAlamat">Alamat pengantaran</label>
+<textarea id="fAlamat" name="alamat" rows="3" autocomplete="street-address" placeholder="Jl. Casablanca No. 12, Gedung A lantai 5, Tebet" required></textarea>
+<p class="ferr" id="eAlamat" hidden>Isi alamat pengantaran.</p>
+</div>
+<p class="pickup-note" id="pickupNote" hidden>Ambil di Tranxquill, Jl. Tebet Barat Raya No.34, Tebet.</p>
+<div class="ff">
+<label for="fCatatan">Catatan <span class="opt">(opsional)</span></label>
+<input id="fCatatan" name="catatan" type="text" placeholder="Level pedas sedang, tanpa daun bawang">
+</div>
+</form>
+</div>
+<div class="cart-foot">
+<div class="foot-row">
+<div class="sum"><span><strong id="cfPorsi">0</strong> porsi</span><strong class="sum-total" id="cfTotal">Rp0</strong></div>
+<button type="button" class="btn cf-send" id="cartSend" disabled><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>Kirim via WhatsApp</button>
+</div>
+<p class="cf-warn" id="cfWarn">Tambah 30 porsi lagi untuk memesan catering.</p>
+<p class="cf-note" id="cfNote" hidden>Ada menu yang harganya menyusul, total dikonfirmasi lewat WhatsApp.</p>
+</div>
+</dialog>
+
+<script>
+(function () {
+  var MIN = 30, KEY = 'txq-cart', WA = '628111889478';
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fmt = function (n) { return 'Rp' + n.toLocaleString('id-ID'); };
+  var cart = {};
+  try { cart = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { cart = {}; }
+  var save = function () { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} };
+
+  var menu = [];
+  document.querySelectorAll('#menu .menu-card').forEach(function (card) {
+    var name = card.querySelector('.mc-name').textContent.trim();
+    var digits = (card.querySelector('.price').textContent.match(/\d/g) || []).join('');
+    var item = { id: name, name: name, price: digits ? parseInt(digits, 10) : null, card: card };
+    var link = card.querySelector('a.btn');
+    var box = document.createElement('div');
+    box.className = 'qty-box';
+    link.replaceWith(box);
+    item.box = box;
+    menu.push(item);
+  });
+  var byId = {}; menu.forEach(function (m) { byId[m.id] = m; });
+  Object.keys(cart).forEach(function (k) { if (!byId[k] || !(cart[k] > 0)) delete cart[k]; });
+
+  function setQty(id, q) {
+    q = Math.max(0, Math.min(999, Math.floor(Number(q) || 0)));
+    if (q > 0) cart[id] = q; else delete cart[id];
+    save(); render();
+  }
+
+  function stepper(item, q, cls) {
+    var wrap = document.createElement('div');
+    wrap.className = 'stepper' + (cls ? ' ' + cls : '');
+    var minus = document.createElement('button');
+    minus.type = 'button'; minus.textContent = '−'; minus.setAttribute('aria-label', 'Kurangi ' + item.name);
+    minus.onclick = function () { setQty(item.id, q - 1); };
+    var input = document.createElement('input');
+    input.type = 'number'; input.min = '0'; input.inputMode = 'numeric'; input.value = q;
+    input.setAttribute('aria-label', 'Jumlah porsi ' + item.name);
+    input.onchange = function () { setQty(item.id, input.value); };
+    var plus = document.createElement('button');
+    plus.type = 'button'; plus.textContent = '+'; plus.setAttribute('aria-label', 'Tambah ' + item.name);
+    plus.onclick = function () { setQty(item.id, q + 1); };
+    wrap.append(minus, input, plus);
+    return wrap;
+  }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var dlg = $('cartDialog');
+
+  function render() {
+    var porsi = 0, total = 0, pending = false;
+    menu.forEach(function (m) {
+      var q = cart[m.id] || 0;
+      porsi += q;
+      if (q && m.price) total += q * m.price;
+      if (q && !m.price) pending = true;
+      m.box.innerHTML = '';
+      if (q) { m.box.appendChild(stepper(m, q)); }
+      else {
+        var add = document.createElement('button');
+        add.type = 'button'; add.className = 'btn add-btn'; add.textContent = 'Tambah';
+        add.setAttribute('aria-label', 'Tambah ' + m.name + ' ke keranjang');
+        add.onclick = function () { setQty(m.id, 1); };
+        m.box.appendChild(add);
+      }
+    });
+    var left = Math.max(0, MIN - porsi);
+    document.body.classList.toggle('has-cart', porsi > 0);
+    $('cartBar').hidden = porsi === 0;
+    if (render.last !== undefined && render.last !== porsi && porsi > 0 && !calm) {
+      var cc = document.querySelector('.cb-count'); cc.classList.remove('bump'); void cc.offsetWidth; cc.classList.add('bump');
+    }
+    render.last = porsi;
+    $('cbPorsi').textContent = porsi + ' porsi';
+    $('cbSub').textContent = left ? 'Kurang ' + left + ' porsi lagi' : 'Minimal order terpenuhi';
+    $('cbTotal').textContent = total ? '· ' + fmt(total) : '';
+    $('cpText').textContent = porsi + ' dari minimal ' + MIN + ' porsi';
+    $('cpFill').style.width = Math.min(100, porsi / MIN * 100) + '%';
+    $('cfPorsi').textContent = porsi;
+    $('cfTotal').textContent = fmt(total) + (pending ? ' +' : '');
+    $('cfNote').hidden = !pending;
+    $('cfWarn').hidden = !left;
+    $('cfWarn').textContent = 'Tambah ' + left + ' porsi lagi untuk memesan catering.';
+    $('cartSend').disabled = porsi < MIN;
+    $('cartEmpty').hidden = porsi > 0; $('cartClear').hidden = porsi === 0;
+
+    var list = $('cartList'); list.innerHTML = '';
+    menu.forEach(function (m) {
+      var q = cart[m.id]; if (!q) return;
+      var li = document.createElement('li');
+      var info = document.createElement('div'); info.className = 'ci-info';
+      var nm = document.createElement('strong'); nm.textContent = m.name;
+      var pr = document.createElement('span');
+      pr.textContent = m.price ? fmt(m.price) + ' × ' + q + ' = ' + fmt(m.price * q) : 'Harga menyusul';
+      info.append(nm, pr);
+      li.append(info, stepper(m, q, 'small'));
+      list.appendChild(li);
+    });
+  }
+
+  function closeCart() {
+    if (!dlg.open || dlg.classList.contains('closing')) return;
+    if (calm) { dlg.close(); return; }
+    dlg.classList.add('closing');
+    var done = false, finish = function () { if (done) return; done = true; dlg.classList.remove('closing'); dlg.close(); };
+    dlg.addEventListener('animationend', function h(e) { if (e.target !== dlg) return; dlg.removeEventListener('animationend', h); finish(); });
+    setTimeout(finish, 400);
+  }
+  $('cartOpen').onclick = function () { dlg.classList.remove('closing'); dlg.showModal(); };
+  $('cartClose').onclick = closeCart;
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) closeCart(); });
+  dlg.addEventListener('cancel', function (e) { e.preventDefault(); closeCart(); });
+  $('cartClear').onclick = function () { cart = {}; save(); render(); };
+  var FKEY = 'txq-form', form = $('cartForm');
+  var fields = { nama: $('fNama'), tanggal: $('fTanggal'), jam: $('fJam'), alamat: $('fAlamat'), catatan: $('fCatatan') };
+  (function () { var d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); fields.tanggal.min = d.toISOString().slice(0, 10); })();
+  try {
+    var saved = JSON.parse(localStorage.getItem(FKEY)) || {};
+    Object.keys(fields).forEach(function (k) { if (saved[k]) fields[k].value = saved[k]; });
+    if (saved.ambil) form.querySelectorAll('input[name=ambil]').forEach(function (r) { r.checked = r.value === saved.ambil; });
+  } catch (e) {}
+  var ambil = function () { return form.querySelector('input[name=ambil]:checked').value; };
+  var saveForm = function () {
+    var o = { ambil: ambil() }; Object.keys(fields).forEach(function (k) { o[k] = fields[k].value; });
+    try { localStorage.setItem(FKEY, JSON.stringify(o)); } catch (e) {}
+  };
+  var syncAmbil = function () {
+    var antar = ambil() === 'Diantar';
+    $('alamatWrap').hidden = !antar; $('pickupNote').hidden = antar;
+    if (!antar) setErr('alamat', false);
+  };
+  var errId = { nama: 'eNama', tanggal: 'eTanggal', jam: 'eJam', alamat: 'eAlamat' };
+  function setErr(k, on) {
+    $(errId[k]).hidden = !on;
+    if (on) { fields[k].setAttribute('aria-invalid', 'true'); fields[k].setAttribute('aria-describedby', errId[k]); }
+    else { fields[k].removeAttribute('aria-invalid'); fields[k].removeAttribute('aria-describedby'); }
+  }
+  function invalid(k) {
+    if (k === 'alamat' && ambil() !== 'Diantar') return false;
+    return !fields[k].value.trim();
+  }
+  Object.keys(errId).forEach(function (k) {
+    fields[k].addEventListener('blur', function () { setErr(k, invalid(k)); });
+    fields[k].addEventListener('input', function () { if (!invalid(k)) setErr(k, false); });
+  });
+  form.addEventListener('input', saveForm);
+  form.addEventListener('change', function () { syncAmbil(); saveForm(); });
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  syncAmbil();
+
+  var tglLabel = function (v) {
+    var p = v.split('-'); var d = new Date(+p[0], +p[1] - 1, +p[2]);
+    return d.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+  };
+
+  $('cartSend').onclick = function () {
+    var bad = Object.keys(errId).filter(invalid);
+    Object.keys(errId).forEach(function (k) { setErr(k, bad.indexOf(k) > -1); });
+    if (bad.length) { fields[bad[0]].focus(); fields[bad[0]].scrollIntoView({ block: 'center' }); return; }
+    var W = 28, num = function (n) { return n.toLocaleString('id-ID'); };
+    var row = function (l, r) { var sp = W - l.length - r.length; return l + (sp > 0 ? Array(sp + 1).join(' ') : ' ') + r; };
+    var wrap = function (t) {
+      var out = [], line = '';
+      t.split(' ').forEach(function (w) {
+        if ((line + ' ' + w).trim().length > W) { if (line) out.push(line); line = w; }
+        else line = (line + ' ' + w).trim();
+      });
+      if (line) out.push(line);
+      return out;
+    };
+    var hr = Array(W + 1).join('-'), body = ['TRANXQUILL - CATERING', hr], porsi = 0, total = 0, pending = false;
+    menu.forEach(function (m) {
+      var q = cart[m.id]; if (!q) return;
+      porsi += q;
+      body = body.concat(wrap(m.name));
+      if (m.price) { total += q * m.price; body.push(row(' ' + q + ' x ' + num(m.price), num(q * m.price))); }
+      else { pending = true; body.push(row(' ' + q + ' porsi', 'menyusul')); }
+    });
+    body.push(hr, row('TOTAL ' + porsi + ' porsi', num(total)));
+    if (pending) body.push('+ harga menyusul');
+    var antar = ambil() === 'Diantar';
+    var data = ['*Data pemesanan*',
+      'Nama: ' + fields.nama.value.trim(),
+      'Tanggal: ' + tglLabel(fields.tanggal.value),
+      'Jam: ' + fields.jam.value.replace(':', '.'),
+      'Pengambilan: ' + ambil()];
+    if (antar) data.push('Alamat: ' + fields.alamat.value.trim().replace(/\s*\n\s*/g, ', '));
+    if (fields.catatan.value.trim()) data.push('Catatan: ' + fields.catatan.value.trim());
+    var msg = ['Halo Tranxquill, berikut pesanan catering saya:', '```', body.join('\n'), '```', ''].concat(data).join('\n');
+    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  };
+
+  render();
+})();
+</script>
+</body>
+</html>
