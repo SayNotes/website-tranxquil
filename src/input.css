@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@source not "../assets/vendor";
 
 /* Token warna, font, dan animasi Tranxquill */
 @theme {

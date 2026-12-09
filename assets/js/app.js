@@ -120,10 +120,12 @@
     var saved = JSON.parse(localStorage.getItem(FKEY)) || {};
     Object.keys(fields).forEach(function (k) { if (saved[k]) fields[k].value = saved[k]; });
     if (saved.ambil) form.querySelectorAll('input[name=ambil]').forEach(function (r) { r.checked = r.value === saved.ambil; });
+    if (saved.loc && window.txqLokasi) window.txqLokasi.set(saved.loc, true);
   } catch (e) {}
   var ambil = function () { return form.querySelector('input[name=ambil]:checked').value; };
   var saveForm = function () {
     var o = { ambil: ambil() }; Object.keys(fields).forEach(function (k) { o[k] = fields[k].value; });
+    o.loc = window.txqLokasi ? window.txqLokasi.get() : null;
     try { localStorage.setItem(FKEY, JSON.stringify(o)); } catch (e) {}
   };
   var syncAmbil = function () {
@@ -145,6 +147,7 @@
     fields[k].addEventListener('blur', function () { setErr(k, invalid(k)); });
     fields[k].addEventListener('input', function () { if (!invalid(k)) setErr(k, false); });
   });
+  if (window.txqLokasi) window.txqLokasi.onChange(saveForm);
   form.addEventListener('input', saveForm);
   form.addEventListener('change', function () { syncAmbil(); saveForm(); });
   form.addEventListener('submit', function (e) { e.preventDefault(); });
@@ -186,7 +189,11 @@
       'Tanggal: ' + tglLabel(fields.tanggal.value),
       'Jam: ' + fields.jam.value.replace(':', '.'),
       'Pengambilan: ' + ambil()];
-    if (antar) data.push('Alamat: ' + fields.alamat.value.trim().replace(/\s*\n\s*/g, ', '));
+    if (antar) {
+      data.push('Alamat: ' + fields.alamat.value.trim().replace(/\s*\n\s*/g, ', '));
+      var pin = window.txqLokasi && window.txqLokasi.link();
+      if (pin) data.push('Lokasi: ' + pin);
+    }
     if (fields.catatan.value.trim()) data.push('Catatan: ' + fields.catatan.value.trim());
     var msg = ['Halo Tranxquill, berikut pesanan catering saya:', '```', body.join('\n'), '```', ''].concat(data).join('\n');
     window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');

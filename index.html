@@ -621,6 +621,23 @@
         <label for="fAlamat" class="text-sm font-bold">Alamat pengantaran</label>
         <textarea id="fAlamat" name="alamat" rows="3" autocomplete="street-address" placeholder="Jl. Casablanca No. 12, Gedung A lantai 5, Tebet" class="field-input min-h-[84px] resize-y" required></textarea>
         <p id="eAlamat" class="m-0 text-[13px] font-semibold text-txq-red-dark" hidden>Isi alamat pengantaran.</p>
+        <div id="lokasiBox" class="mt-1 flex flex-col gap-2">
+          <button type="button" id="lokasiOpen" class="flex min-h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-xl border-[1.5px] border-dashed border-txq-leaf bg-white px-3 py-2.5 text-[15px] font-bold text-txq-leaf-dark transition hover:bg-[#E8F5EA]">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>
+            Tandai lokasi di peta
+          </button>
+          <p id="lokasiHint" class="m-0 text-[13px] text-txq-soft">Opsional, tapi membantu kurir menemukan lokasimu. Link Google Maps ikut terkirim di WhatsApp.</p>
+          <div id="lokasiChosen" class="flex items-center justify-between gap-2 rounded-xl bg-[#E8F5EA] py-2 pr-1.5 pl-3" hidden>
+            <div class="flex min-w-0 flex-col">
+              <strong class="flex items-center gap-1.5 text-[14px] text-txq-leaf-dark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Lokasi sudah ditandai</strong>
+              <a id="lokasiLink" href="#" target="_blank" rel="noopener" class="inline-flex min-h-8 items-center text-[13px] font-semibold text-txq-leaf-dark underline">Lihat di Google Maps</a>
+            </div>
+            <div class="flex shrink-0 items-center">
+              <button type="button" id="lokasiUbah" class="min-h-11 cursor-pointer border-0 bg-transparent px-2.5 text-[13px] font-bold text-txq-leaf-dark underline">Ubah</button>
+              <button type="button" id="lokasiHapus" class="min-h-11 cursor-pointer border-0 bg-transparent px-2.5 text-[13px] font-semibold text-txq-soft underline">Hapus</button>
+            </div>
+          </div>
+        </div>
       </div>
       <p id="pickupNote" class="m-0 -mt-1 rounded-[10px] bg-txq-sand px-3 py-2.5 text-[13px] text-txq-muted" hidden>Ambil di Tranxquill, Jl. Tebet Barat Raya No.34, Tebet.</p>
       <div class="flex min-w-0 flex-col gap-1.5">
@@ -640,6 +657,39 @@
   </div>
 </dialog>
 
+<dialog id="mapDialog" class="cart mx-auto mt-auto mb-0 h-[88vh] max-h-[88vh] w-full max-w-[560px] overflow-hidden rounded-t-3xl border-0 bg-txq-cream p-0 font-sans text-txq-ink md:mb-auto md:h-[640px] md:rounded-3xl" aria-labelledby="mapTitle">
+  <div class="flex shrink-0 items-center justify-between border-b border-txq-line px-5 pt-[18px] pb-3.5">
+    <h2 id="mapTitle" class="m-0 font-display text-[26px] font-normal tracking-[.5px]">Tandai lokasi pengantaran</h2>
+    <button type="button" id="mapClose" class="flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full border-0 bg-white text-txq-ink" aria-label="Tutup peta"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+  </div>
+
+  <div class="relative shrink-0 border-b border-txq-line px-5 py-3">
+    <form id="mapSearch" class="flex gap-2" role="search" novalidate>
+      <label for="mapQuery" class="sr-only">Cari alamat atau nama tempat</label>
+      <input id="mapQuery" type="search" enterkeyhint="search" autocomplete="off" placeholder="Cari alamat atau nama gedung" class="field-input min-w-0 flex-1">
+      <button type="submit" class="min-h-[46px] shrink-0 cursor-pointer rounded-xl border-0 bg-txq-ink px-4 text-[15px] font-bold text-white">Cari</button>
+    </form>
+    <ul id="mapResults" class="absolute inset-x-5 top-full z-1100 m-0 mt-1 flex max-h-56 list-none flex-col overflow-y-auto rounded-xl border border-txq-border bg-white p-1 shadow-lg" hidden></ul>
+  </div>
+
+  <div class="relative min-h-0 flex-1 bg-txq-sand">
+    <div id="mapCanvas" class="absolute inset-0" role="application" aria-label="Peta. Geser peta sampai pin berada di lokasi pengantaran."></div>
+    <div id="mapPin" class="pointer-events-none absolute top-1/2 left-1/2 z-1000 -translate-x-1/2 -translate-y-full transition-transform duration-150 motion-reduce:transition-none" aria-hidden="true">
+      <svg width="44" height="56" viewBox="0 0 44 56" class="drop-shadow-[0_6px_6px_rgba(0,0,0,.3)]"><path d="M22 54C22 54 4 33.5 4 21.5a18 18 0 0 1 36 0C40 33.5 22 54 22 54z" fill="#D7261E" stroke="#fff" stroke-width="3"></path><circle cx="22" cy="21" r="6.5" fill="#fff"></circle></svg>
+    </div>
+    <button type="button" id="mapLocate" class="absolute right-3 bottom-8 z-1000 flex min-h-11 cursor-pointer items-center gap-1.5 rounded-full border-0 bg-white px-3.5 text-[14px] font-bold text-txq-ink shadow-md">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.5"></circle><circle cx="12" cy="12" r="8"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path></svg>
+      Lokasiku
+    </button>
+  </div>
+
+  <div class="flex shrink-0 flex-col gap-2 border-t border-txq-line bg-white px-5 pt-3 pb-4 shadow-[0_-8px_20px_rgba(80,40,10,.06)]">
+    <p id="mapStatus" class="m-0 min-h-[18px] text-[13px] text-txq-soft" role="status" aria-live="polite">Geser peta sampai pin berada tepat di lokasi pengantaran.</p>
+    <button type="button" id="mapConfirm" class="flex min-h-12 w-full cursor-pointer items-center justify-center rounded-full border-0 bg-txq-leaf px-5 py-3.5 text-[15px] font-extrabold text-white transition hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:bg-[#E6DCCD] disabled:text-txq-faint disabled:hover:translate-y-0" disabled>Pakai lokasi ini</button>
+  </div>
+</dialog>
+
+<script src="assets/js/lokasi.js"></script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>

@@ -5,10 +5,12 @@
   "description": "Landing page catering Tranxquill (HTML + Tailwind CSS)",
   "scripts": {
     "dev": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --watch",
-    "build": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify"
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify",
+    "vendor": "node scripts/vendor.mjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
+    "leaflet": "^1.9.4",
     "tailwindcss": "^4.3.5"
   }
 }
