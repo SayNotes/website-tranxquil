@@ -42,10 +42,13 @@
 }
 
 @layer components {
-  /* Latar titik-titik di hero */
+  /* Latar hero: titik-titik di atas gradasi merah tipis (atas agak terang, bawah agak gelap).
+     Kontras teks putih tetap di atas 4,7:1 */
   .bg-dots {
-    background-image: radial-gradient(rgb(255 255 255 / .10) 1.5px, transparent 1.6px);
-    background-size: 22px 22px;
+    background-image:
+      radial-gradient(rgb(255 255 255 / .10) 1.5px, transparent 1.6px),
+      linear-gradient(165deg, #DC2C23 0%, #D7261E 45%, #C4211A 100%);
+    background-size: 22px 22px, auto;
   }
 
   /* Tombol tambah & pengatur jumlah (dibuat oleh assets/js/app.js) */
