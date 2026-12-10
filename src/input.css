@@ -51,6 +51,21 @@
     background-size: 22px 22px, auto;
   }
 
+  /* Teks lencana hero berganti tiap 3 detik: masuk dari bawah, keluar ke atas.
+     Semua teks ditumpuk di satu sel grid, jadi lebar lencana mengikuti teks terpanjang. */
+  .badge-swap { display: grid; overflow: hidden; line-height: 24px; }
+  .badge-swap > span {
+    grid-area: 1 / 1;
+    white-space: nowrap;
+    opacity: 0;
+    animation: badge-swap 12s ease-in-out infinite both;
+    animation-delay: calc(var(--i) * 3s - .5s);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .badge-swap > span { animation: none; }
+    .badge-swap > span:first-child { opacity: 1; }
+  }
+
   /* Tombol tambah & pengatur jumlah (dibuat oleh assets/js/app.js) */
   .qty-box { @apply ml-auto flex justify-end; }
   .add-btn {
@@ -110,5 +125,10 @@
 @keyframes cart-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes cart-fade-out { to { opacity: 0; } }
 @keyframes bar-in { from { transform: translateY(140%); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes badge-swap {
+  0% { opacity: 0; transform: translateY(80%); }
+  3%, 22% { opacity: 1; transform: none; }
+  25%, 100% { opacity: 0; transform: translateY(-80%); }
+}
 @keyframes bump { 40% { transform: scale(1.18); } 100% { transform: none; } }
 @keyframes item-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
